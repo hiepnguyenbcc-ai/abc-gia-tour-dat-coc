@@ -11,3 +11,6 @@ MA_GIAM = {
     "HE2026": {"phan_tram": 10, "toi_da": 500, "het_han": "2026-08-31"},
     "TET2027": {"phan_tram": 15, "toi_da": 1000, "het_han": "2027-02-10"},
 }
+
+# phan_tram: % đặt cọc, toi_thieu: tiền cọc ít nhất, han_truoc_ngay: trả nốt trước ngày đi mấy ngày
+DAT_COC = {"phan_tram": 30, "toi_thieu": 1000, "han_truoc_ngay": 7}
